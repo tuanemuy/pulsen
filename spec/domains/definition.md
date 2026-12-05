@@ -232,7 +232,7 @@ WorkflowParseError =
 
 ### WorkflowAssembler
 
-- 責務: 構造化済み入力(`RawWorkflowDoc`)を厳格スキーマで `ParsedWorkflow` に組み立てる。**YAML 構文解析はドメインの責務ではない**(ドメインは外部クレートに依存しない。CLAUDE.md): テキスト → `RawWorkflowDoc` の変換と、構文エラー(`YamlSyntax`)・スキーマ外キー(`UnknownKey`)の検出は WorkflowStore アダプターの責務とし、エラー型(`WorkflowParseError`)の定義だけをドメインが持つ(ConfigStore の配置と対称)
+- 責務: 構造化済み入力(`RawWorkflowDoc`)を厳格スキーマで `ParsedWorkflow` に組み立てる。**YAML 構文解析はドメインの責務ではない**(ドメインは外部クレートに依存しない。AGENTS.md): テキスト → `RawWorkflowDoc` の変換と、構文エラー(`YamlSyntax`)・スキーマ外キー(`UnknownKey`)の検出は WorkflowStore アダプターの責務とし、エラー型(`WorkflowParseError`)の定義だけをドメインが持つ(ConfigStore の配置と対称)
 - 入力型 `RawWorkflowDoc`(ドメイン定義のプレーンな DTO。所有データのみ・外部クレート非依存):
 
   ```
